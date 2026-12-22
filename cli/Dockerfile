@@ -3,7 +3,7 @@
 #   docker build -t wxy cli
 #   docker run --rm -v "$PWD":/data wxy --help
 
-ARG CORE_REV=be5f9e53c43ef543bb672f08cefaaa43bb892c92
+ARG CORE_REV=e6d181a016a921882b5cec0fa6419a839256e634
 
 FROM rust:1-bookworm AS build
 ARG CORE_REV
